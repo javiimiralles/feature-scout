@@ -10,10 +10,10 @@ It answers "what should I build next?" — not "what is wrong with my code?".
 
    ```bash
    # Current project
-   npx skills add <your-github-username>/feature-scout@feature-scout
+   npx skills add javiimiralles/feature-scout@feature-scout
 
    # Global (all projects)
-   npx skills add <your-github-username>/feature-scout@feature-scout -g
+   npx skills add javiimiralles/feature-scout@feature-scout -g
    ```
 
    Or copy the skill folder manually into your agent's skills directory:
